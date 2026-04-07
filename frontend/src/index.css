@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Typography */
+  font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Dark Color Palette */
+  --bg-base:       #0b0f1e;
+  --bg-surface:    #111827;
+  --bg-elevated:   #1a2236;
+  --bg-card:       rgba(26, 34, 54, 0.75);
+  --bg-hover:      rgba(79, 120, 255, 0.08);
+
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-active: rgba(99, 147, 255, 0.45);
+
+  --text-primary:  #eef2ff;
+  --text-secondary: #8b9ec9;
+  --text-muted:    #5b6b8c;
+
+  --accent:        #4f78ff;
+  --accent-light:  #6390ff;
+  --accent-glow:   rgba(79, 120, 255, 0.25);
+
+  --green:  #22d47b;
+  --yellow: #fbbf24;
+  --red:    #f87171;
+  --purple: #a78bfa;
+
+  --radius-sm:  10px;
+  --radius-md:  16px;
+  --radius-lg:  22px;
+
+  --shadow-card: 0 4px 30px rgba(0, 0, 0, 0.45), 0 1px 0 rgba(255,255,255,0.04) inset;
+  --shadow-glow: 0 0 24px rgba(79, 120, 255, 0.2);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(79, 120, 255, 0.15) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 100%, rgba(167, 139, 250, 0.10) 0%, transparent 55%);
+  background-attachment: fixed;
+}
+
+#root {
+  min-height: 100vh;
+}
